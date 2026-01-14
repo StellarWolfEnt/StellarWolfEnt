@@ -6,8 +6,6 @@ Stellar Wolf Entertainment develops video games with an emphasis on deep systems
 
 We believe players are the lifeblood of a studio. Design decisions, technical tradeoffs, and long-term support are all made with player experience and longevity in mind.
 
----
-
 ## Philosophy
 
 - **Replayability over spectacle**  
@@ -22,8 +20,6 @@ We believe players are the lifeblood of a studio. Design decisions, technical tr
 - **Respect the player**  
   Players invest time and trust. That investment is taken seriously.
 
----
-
 ## This Repository
 
 This repository serves as the official public hub for Stellar Wolf Entertainment.
@@ -35,16 +31,10 @@ It contains:
 
 This is not a scratchpad or experimental dumping ground. Content here reflects projects intended for long-term use, reference, or release.
 
----
-
 ## Project Status
 
-- **Aurora Game Engine** — Active development  
-- **Collibc** — Active development  
-- **Alderon** (Simulation Game) — Dormant  
-  - Development will resume once Aurora Engine reaches the required level of maturity
-
----
+- **Aurora Game Engine:** Active development
+- **Alderon:** Active Development
 
 ## Contact & Links
 
