@@ -26,15 +26,15 @@ This repository serves as the official public hub for Stellar Wolf Entertainment
 
 It contains:
 - Officially released libraries developed by the studio
-- The reference source for the **Aurora Game Engine**
+- The reference source for the **Grimoire Game Engine** formerly titled the **Aurora Game Engine**
 - Open-source games released by the studio
 
 This is not a scratchpad or experimental dumping ground. Content here reflects projects intended for long-term use, reference, or release.
 
 ## Project Status
 
-- **Aurora Game Engine:** Active development
-- **Alderon:** Active Development
+- **Grimoire Game Engine:** Active development
+- **Untitled Game:** Active Development
 
 ## Contact & Links
 
